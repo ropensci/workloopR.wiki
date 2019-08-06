@@ -1,4 +1,6 @@
-After every change:
+Steps for Vikram/Shree to take each time we update the package
+
+Must run after every change:
 * Update Version in DESCRIPTION
 * spelling::spell_check_package()
 * install() package and restart R
