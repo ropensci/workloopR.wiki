@@ -7,7 +7,6 @@ Steps for Vikram/Shree to take each time we update the package
 * `devtools::check()`
 * `goodpractice::gp()`
 * `codemetar::write_codemeta()`
-* `R CMD Rd2pdf X:/Dropbox/workloopR/workloopr`
 * `pkgdown::build_site()`
 
 ### OPTIONAL:
